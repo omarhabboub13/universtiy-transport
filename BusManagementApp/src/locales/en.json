@@ -1,0 +1,135 @@
+{
+  "common": {
+    "profile": "Profile",
+    "home": "Home",
+    "presets": "Presets"
+  },
+  "header": {
+    "title": "Vote for Pickup",
+    "subtitle": "Choose your preferred location",
+    "track_bus": "Track Bus",
+    "language_ar": "العربية",
+    "language_en": "English"
+  },
+  "section": {
+    "title": "Available Pickup Points",
+    "subtitle": "Pull down to refresh • Tap to vote"
+  },
+  "location": {
+    "unknown": "Unknown Location"
+  },
+  "time": {
+    "unknown": "Unknown Time"
+  },
+  "bus": {
+    "number": "Bus #{number}",
+    "loading": "Loading...",
+    "unknown": "Unknown",
+    "location": "Location: {lat}, {lng}"
+  },
+  "success": {
+    "title": "Success! 🎉",
+    "vote_submitted": "Your vote has been submitted successfully!"
+  },
+  "error": {
+    "title": "Error ❌",
+    "refresh_failed": "Failed to refresh data. Please try again.",
+    "vote_failed": "Failed to submit your vote. Please try again."
+  },
+  "vote": {
+    "thank_you": "Thank you!",
+    "submitted": "You've submitted your vote."
+  },
+  "empty": {
+    "title": "No Pickup Points",
+    "message": "No pickup points are currently available\nPull down to refresh"
+  },
+  "refresh": {
+    "title": "Pull to refresh..."
+  },
+  "map": {
+    "title": "Live Bus Tracking",
+    "tracking_active": "Live tracking active",
+    "latitude": "Lat: {value}",
+    "longitude": "Lng: {value}",
+    "last_updated": "Last updated: {time}"
+  },
+  "debug": {
+    "fetch": "Debug Fetch"
+  },
+  "login": {
+    "title": "Login",
+    "phone_placeholder": "Phone",
+    "password_placeholder": "Password",
+    "button": "Login",
+    "signup_prompt": "Don't have an account? Sign Up",
+    "error_unauthorized": "Your account is not active or login credentials are incorrect.",
+    "error_network": "Network error. Please try again later."
+  },
+  "profile": {
+    "loading": "Loading profile...",
+    "error": "Failed to load profile",
+    "retry": "Try Again",
+    "default_name": "John Doe",
+    "default_phone": "+1 234 567 890",
+    "status_active": "Active",
+    "section_account": "Account",
+    "menu": {
+      "edit_profile": "Edit Profile",
+      "notifications": "Notifications",
+      "settings": "Settings",
+      "help": "Help & Support",
+      "about": "About"
+    },
+    "sign_out": "Sign Out",
+    "version": "version 1.0.0"
+  },
+  "presets": {
+    "title": "Schedule Presets",
+    "add_button": "+ Add Preset",
+    "loading": "Loading presets...",
+    "error": "Failed to load presets",
+    "error_description": "Please check your connection and try again",
+    "retry": "Try Again",
+    "empty": "No presets found",
+    "empty_description": "Create your first preset to get started",
+    "create_title": "Create Preset",
+    "edit_title": "Edit Preset",
+    "cancel": "Cancel",
+    "save": "Save",
+    "day": "Day",
+    "start_hour": "Start Hour",
+    "end_hour": "End Hour",
+    "select_day": "Select day",
+    "select_start_hour": "Select start hour",
+    "select_end_hour": "Select end hour",
+    "error_title": "Error",
+    "success_title": "Success",
+    "validation_error": "Please fill in all fields",
+    "create_success": "Preset created successfully",
+    "update_success": "Preset updated successfully",
+    "save_error": "Failed to save preset. Please try again.",
+    "delete_title": "Delete Preset",
+    "delete_confirm": "Are you sure you want to delete the preset for {day}?",
+    "delete": "Delete",
+    "edit": "Edit",
+    "delete_success": "Preset deleted successfully",
+    "delete_error": "Failed to delete preset. Please try again.",
+    "actions": "actions",
+    "options": {
+      "Friday": "Friday",
+      "Saturday": "Saturday",
+      "Sunday": "Sunday",
+      "Monday": "Monday",
+      "Tuesday": "Tuesday",
+      "Wednesday": "Wednesday",
+      "8:30": "8:30",
+      "10:00": "10:00",
+      "11:45": "11:45",
+      "1:15": "1:15",
+      "11:30": "11:30",
+      "1:00": "1:00",
+      "3:00": "3:00"
+    }
+  }
+}

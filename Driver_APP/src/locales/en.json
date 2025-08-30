@@ -1,0 +1,35 @@
+{
+  "trips": {
+    "title": "Today's Trips",
+    "welcome": "Welcome, {{name}}",
+    "startAll": "Start All Trips"
+  },
+  "logout": {
+    "title": "Logout",
+    "message": "Are you sure you want to logout?",
+    "cancel": "Cancel",
+    "confirm": "Logout",
+    "button": "Logout"
+  },
+  "summary": {
+    "total": "Total",
+    "active": "Active",
+    "pending": "Pending"
+  },
+  "loading": {
+    "text": "Loading trips..."
+  },
+  "trip": {
+    "number": "Trip {{number}}",
+    "running": "Running",
+    "pending": "Pending",
+    "location": "Location",
+    "time": "Time",
+    "date": "Date",
+    "bus": "Bus"
+  },
+  "empty": {
+    "title": "No Trips Found",
+    "subtitle": "You don’t have any trips assigned at the moment."
+  }
+}

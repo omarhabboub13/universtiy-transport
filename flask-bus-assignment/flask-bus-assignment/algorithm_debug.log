@@ -1,0 +1,50 @@
+
+=== STARTING FIXED OR-TOOLS OPTIMIZATION ===
+Total students to assign: 26
+Total capacity of all buses: 48
+Time slots found: ['683c7e496048ff55a8449192']
+Fixed OR-Tools problem size: 4 point-times, 2 buses
+Solving Fixed OR-Tools optimization problem...
+Fixed OR-Tools solve time: 0.15 seconds
+Fixed OR-Tools status: OPTIMAL
+Fixed OR-Tools found solution!
+Fixed OR-Tools: Assigned 6 students from 6867d49d1b8305deb326f7e1 to 2
+Fixed OR-Tools: Assigned 6 students from 6867d4a21b8305deb326f7ed to 2
+Fixed OR-Tools: Assigned 12 students from 6867d4a61b8305deb326f7f9 to 2
+Fixed OR-Tools: Assigned 2 students from 6867d4ac1b8305deb326f805 to 1
+Fixed OR-Tools: 1 - Time 683c7e496048ff55a8449192: 2/24 (8.3%) [High=0, Waste=22]
+Fixed OR-Tools: 2 - Time 683c7e496048ff55a8449192: 24/24 (100.0%) [High=1, Waste=0]
+
+=== FIXED OR-TOOLS RESULTS ===
+Students assigned: 26/26
+Buses used: 2/2
+Average utilization: 54.2%
+Overall efficiency: 54.2%
+Solver objective value: 261600.00000000003
+Objective breakdown: {'students_assigned': 26, 'capacity_used': 26, 'high_util_count': 1, 'total_wasted': 22, 'buses_used': 2, 'avg_utilization': 54.166666666666664}
+
+=== STARTING FIXED OR-TOOLS OPTIMIZATION ===
+Total students to assign: 27
+Total capacity of all buses: 48
+Time slots found: ['683c7e496048ff55a8449192', '683f0b63ed3907a49094fdbe']
+Fixed OR-Tools problem size: 5 point-times, 2 buses
+Solving Fixed OR-Tools optimization problem...
+Fixed OR-Tools solve time: 0.05 seconds
+Fixed OR-Tools status: OPTIMAL
+Fixed OR-Tools found solution!
+Fixed OR-Tools: Assigned 6 students from 6867d49d1b8305deb326f7e1 to 2
+Fixed OR-Tools: Assigned 6 students from 6867d4a21b8305deb326f7ed to 2
+Fixed OR-Tools: Assigned 12 students from 6867d4a61b8305deb326f7f9 to 2
+Fixed OR-Tools: Assigned 2 students from 6867d4ac1b8305deb326f805 to 1
+Fixed OR-Tools: Assigned 1 students from 6867e7481b8305deb326fc7c to 2
+Fixed OR-Tools: 1 - Time 683c7e496048ff55a8449192: 2/24 (8.3%) [High=0, Waste=22]
+Fixed OR-Tools: 2 - Time 683c7e496048ff55a8449192: 24/24 (100.0%) [High=1, Waste=0]
+Fixed OR-Tools: 2 - Time 683f0b63ed3907a49094fdbe: 1/24 (4.2%) [High=0, Waste=23]
+
+=== FIXED OR-TOOLS RESULTS ===
+Students assigned: 27/27
+Buses used: 2/2
+Average utilization: 37.5%
+Overall efficiency: 54.2%
+Solver objective value: 270550.0
+Objective breakdown: {'students_assigned': 27, 'capacity_used': 27, 'high_util_count': 1, 'total_wasted': 45, 'buses_used': 2, 'avg_utilization': 37.5}
